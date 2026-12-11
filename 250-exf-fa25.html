@@ -7327,7 +7327,6 @@ MathJax = {
 };
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
-
 <!-- End of mathjax configuration --><script type="module">
   document.addEventListener("DOMContentLoaded", async () => {
     const diagrams = document.querySelectorAll(".jp-Mermaid > pre.mermaid");
@@ -8061,9 +8060,9 @@ $$ 4s^2 -8s+32 = s(s^2+16) \left( \dfrac{A}{s} + \dfrac{Bs+C}{s^2+16} \right) = 
 Matching coefficients yields
 $$\left\{ \begin{array}{rl} A + B &amp;= 4 \\ C &amp;= -8 \\ 16A &amp;= 32 \end{array} \right. .$$
 We have $A = 2 \implies B = 2$, and so putting it all together we have
-$$X(s) = \dfrac{2}{s} + \dfrac{2s-8}{s^2 + 16} = \dfrac 2 s + 2 \dfrac{s}{s^2 + 16} - 2 \dfrac{4}{s^2 + 16}.$$
+$$Y(s) = \dfrac{2}{s} + \dfrac{2s-8}{s^2 + 16} = \dfrac 2 s + 2 \dfrac{s}{s^2 + 16} - 2 \dfrac{4}{s^2 + 16}.$$
 Therefore,
-$$ \boxed{x(t) = 2 + 2 \cos(4t) - 2 \sin(4t)}.$$
+$$ \boxed{y(t) = 2 + 2 \cos(4t) - 2 \sin(4t)}.$$
 (Remember $\mathcal{L}\{ \cos(kt) \} = \dfrac{s}{s^2 + k^2}$ and $\mathcal{L}\{ \sin(kt) \} = \dfrac{k}{s^2 + k^2},$ so you have to be careful with the constant factor $k$ when obtaining $\sin(kt)$ as an inverse transform.)
 </details>
 <ol start="11">
@@ -8088,11 +8087,11 @@ $$0s+1 = (s-4)(s+2) \left( \dfrac{A}{s-4} + \dfrac{B}{s+2}\right) = A(s+2) + B(s
 Matching coefficients yields
 $$ \left\{ \begin{array}{rl} A + B &amp;= 0 \\ 2A - 4B &amp;= 1 \end{array} \right. .$$
 Adding 4 times the first equation to the second (to cancel out the $B$s) yields $6A = 1 \implies A = \frac 1 6$, and then $B = - \frac 1 6$ and
-$$X(s) = e^{-7s} \left( \dfrac{1/6}{s-4} - \dfrac{1/6}{s+2}\right).$$
+$$Y(s) = e^{-7s} \left( \dfrac{1/6}{s-4} - \dfrac{1/6}{s+2}\right).$$
 Using 
 $$\mathcal{L}^{-1} \{ e^{-7s}F(s)\} = u(t-7) f(t-7)$$
 yields
-$$\boxed{x(t) = u(t-7) \left( \dfrac{e^{4(t-7)}}{6} - \dfrac{e^{-2(t-7)}}{6}\right)}.$$
+$$\boxed{y(t) = u(t-7) \left( \dfrac{e^{4(t-7)}}{6} - \dfrac{e^{-2(t-7)}}{6}\right)}.$$
 (Here we called $F(s) = \dfrac{1/6}{s-4} - \dfrac{1/6}{s+2}$ so that $f(t) = \dfrac{e^{4t}}{6} - \dfrac{e^{-2t}}{6}.$)
 </details>
 </div>
